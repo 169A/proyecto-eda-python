@@ -48,7 +48,7 @@ Datos transformados (`data/processed/`):
 Requisitos: Python 3.10 o superior y Visual Studio Code con la extensión de Jupyter.
 
 ```bash
-git clone https://github.com/<usuario>/proyecto-eda-python.git
+git clone https://github.com/169A/proyecto-eda-python.git
 cd proyecto-eda-python
 python3 -m venv .venv
 source .venv/bin/activate          # en Windows: .venv\Scripts\activate
