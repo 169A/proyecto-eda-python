@@ -1,0 +1,9 @@
+# Entorno virtual y cachés
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Sistema y editor
+.DS_Store
+.vscode/

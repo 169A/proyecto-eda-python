@@ -1,0 +1,17 @@
+,,n,contrataciones,tasa,dif_vs_media_pp
+poutcome,success,1372,894,65.16,53.9
+poutcome,failure,4242,603,14.21,2.95
+poutcome,nonexistent,35418,3125,8.82,-2.44
+contact,cellular,26108,3849,14.74,3.48
+contact,telephone,14924,773,5.18,-6.08
+tramo_empleo,bajo (<5.050),3301,1615,48.92,37.66
+tramo_empleo,medio (5.050-5.150),10176,1685,16.56,5.3
+tramo_empleo,alto (>5.150),27555,1322,4.8,-6.46
+contactos_campania,1,17563,2286,13.02,1.76
+contactos_campania,6+,3377,185,5.48,-5.78
+grupo_edad,<25,948,224,23.63,12.37
+grupo_edad,35-44,11871,1030,8.68,-2.58
+grupo_edad,65+,591,275,46.53,35.27
+job,student,868,274,31.57,20.31
+job,retired,1718,434,25.26,14.0
+job,blue-collar,9216,637,6.91,-4.35
